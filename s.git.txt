@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cigarette Information Site</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        h1, h2 { color: #333; }
+        .warning { background-color: #ffe6e6; border: 1px solid #ff9999; padding: 10px; margin: 10px 0; }
+        img { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Cigarette Information Site</h1>
+        <p>This site provides factual information about cigarettes. Note: Smoking is harmful to health.</p>
+    </header>
+
+    <section id="introduction">
+        <h2>What is a Cigarette?</h2>
+        <p>A cigarette is a narrow cylinder of finely cut tobacco leaves rolled in thin paper for smoking. It typically contains nicotine, a highly addictive substance, along with other chemicals produced during combustion.</p>
+        <img src="https://example.com/cigarette-image.jpg" alt="A pack of cigarettes" /> <!-- Replace with a real image URL -->
+    </section>
+
+    <section id="history">
+        <h2>History of Cigarettes</h2>
+        <p>Cigarettes originated in the 19th century. The first commercial cigarettes were made in the 1860s in Spain and France. Mass production began in the early 20th century, with brands like Camel and Marlboro becoming popular. Global consumption peaked in the mid-20th century but has declined due to health awareness.</p>
+    </section>
+
+    <section id="health-effects">
+        <h2>Health Effects</h2>
+        <div class="warning">
+            <strong>Warning:</strong> Smoking cigarettes is linked to numerous health risks, including lung cancer, heart disease, emphysema, and premature death. It can also harm non-smokers through secondhand smoke. Quitting smoking significantly reduces these risks. Consult a healthcare professional for cessation support.
+        </div>
+        <ul>
+            <li><strong>Short-term:</strong> Increased heart rate, coughing, and reduced lung function.</li>
+            <li><strong>Long-term:</strong> Chronic obstructive pulmonary disease (COPD), cardiovascular issues, and various cancers.</li>
+            <li><strong>Addiction:</strong> Nicotine is as addictive as heroin or cocaine, making quitting difficult.</li>
+        </ul>
+        <p>Source: Centers for Disease Control and Prevention (CDC) and World Health Organization (WHO).</p>
+    </section>
+
+    <section id="types">
+        <h2>Types of Cigarettes</h2>
+        <ul>
+            <li><strong>Regular:</strong> Standard tobacco cigarettes.</li>
+            <li><strong>Light/Low-Tar:</strong> Claim lower tar but still harmful.</li>
+            <li><strong>Menthol:</strong> Flavored with menthol for a cooling sensation.</li>
+            <li><strong>Electronic Cigarettes (E-Cigs/Vapes):</strong> Battery-powered devices that heat liquid containing nicotine. Often marketed as safer, but long-term effects are still under study.</li>
+        </ul>
+    </section>
+
+    <section id="alternatives">
+        <h2>Alternatives and Quitting</h2>
+        <p>If you're considering quitting, options include nicotine replacement therapy (patches, gum), counseling, or apps like QuitNow!. Alternatives like herbal cigarettes or vaping may seem appealing but aren't risk-free.</p>
+        <p>For more help: Visit <a href="https://www.cdc.gov/tobacco" target="_blank">CDC Tobacco Page</a> or <a href="https://www.who.int/news-room/fact-sheets/detail/tobacco" target="_blank">WHO Fact Sheet</a>.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Cigarette Info Site. This is for educational purposes only. Smoking is not recommended.</p>
+    </footer>
+</body>
+</html>
